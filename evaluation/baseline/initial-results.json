@@ -1,0 +1,712 @@
+{
+  "top_k": 5,
+  "query_count": 21,
+  "corpus": {
+    "chunk_count": 11,
+    "sha256": "88ca6e78cea946fbe2fc8e4c15aa8b73c1e38abb12c5461c8dfc36f696cd966e"
+  },
+  "semantic": {
+    "recall_at_k": 0.9523809523809523,
+    "mrr_at_k": 0.861111111111111,
+    "mean_query_latency_seconds": 0.017191133328846524
+  },
+  "tfidf_baseline": {
+    "recall_at_k": 0.9047619047619048,
+    "mrr_at_k": 0.753968253968254
+  },
+  "per_query": [
+    {
+      "id": "q01",
+      "query": "como crear un entorno virtual",
+      "relevant_chunk_ids": [
+        "introduccion.md#8ba616c9aa3db426"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "introduccion.md#8ba616c9aa3db426",
+          "introduccion.md#127718028defa53d",
+          "api.md#3119915db6c0ab95",
+          "instalacion.md#e97eefafc5886f07",
+          "instalacion.md#335c9b658602e12c"
+        ],
+        "relevant_ranks": {
+          "introduccion.md#8ba616c9aa3db426": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "introduccion.md#8ba616c9aa3db426",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "uso.md#e1f62ff41177c0e8",
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754"
+        ],
+        "relevant_ranks": {
+          "introduccion.md#8ba616c9aa3db426": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q02",
+      "query": "requisitos de Python",
+      "relevant_chunk_ids": [
+        "introduccion.md#516dad1a0ed21192"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "introduccion.md#516dad1a0ed21192",
+          "instalacion.md#335c9b658602e12c",
+          "introduccion.md#8ba616c9aa3db426",
+          "introduccion.md#127718028defa53d",
+          "uso.md#e1f62ff41177c0e8"
+        ],
+        "relevant_ranks": {
+          "introduccion.md#516dad1a0ed21192": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "introduccion.md#516dad1a0ed21192",
+          "instalacion.md#335c9b658602e12c",
+          "introduccion.md#8ba616c9aa3db426",
+          "uso.md#38951866b8657542",
+          "instalacion.md#e97eefafc5886f07"
+        ],
+        "relevant_ranks": {
+          "introduccion.md#516dad1a0ed21192": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q03",
+      "query": "memoria RAM necesaria",
+      "relevant_chunk_ids": [
+        "introduccion.md#516dad1a0ed21192"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "introduccion.md#516dad1a0ed21192",
+          "evaluacion.md#0a4925d4800db687",
+          "introduccion.md#127718028defa53d",
+          "instalacion.md#e97eefafc5886f07",
+          "api.md#3119915db6c0ab95"
+        ],
+        "relevant_ranks": {
+          "introduccion.md#516dad1a0ed21192": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "introduccion.md#516dad1a0ed21192",
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f"
+        ],
+        "relevant_ranks": {
+          "introduccion.md#516dad1a0ed21192": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q04",
+      "query": "se necesita tarjeta grafica",
+      "relevant_chunk_ids": [
+        "introduccion.md#516dad1a0ed21192"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "introduccion.md#516dad1a0ed21192",
+          "introduccion.md#127718028defa53d",
+          "instalacion.md#e97eefafc5886f07",
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f"
+        ],
+        "relevant_ranks": {
+          "introduccion.md#516dad1a0ed21192": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "evaluacion.md#0a4925d4800db687",
+          "introduccion.md#516dad1a0ed21192",
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "evaluacion.md#0fa2a80dbcda506f"
+        ],
+        "relevant_ranks": {
+          "introduccion.md#516dad1a0ed21192": 2
+        },
+        "first_relevant_rank": 2
+      }
+    },
+    {
+      "id": "q05",
+      "query": "instalar paquete editable",
+      "relevant_chunk_ids": [
+        "instalacion.md#335c9b658602e12c"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "instalacion.md#335c9b658602e12c",
+          "introduccion.md#8ba616c9aa3db426",
+          "instalacion.md#e97eefafc5886f07",
+          "introduccion.md#127718028defa53d",
+          "uso.md#38951866b8657542"
+        ],
+        "relevant_ranks": {
+          "instalacion.md#335c9b658602e12c": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "instalacion.md#335c9b658602e12c",
+          "introduccion.md#8ba616c9aa3db426",
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "evaluacion.md#0a4925d4800db687"
+        ],
+        "relevant_ranks": {
+          "instalacion.md#335c9b658602e12c": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q06",
+      "query": "dependencias de desarrollo",
+      "relevant_chunk_ids": [
+        "instalacion.md#335c9b658602e12c"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "introduccion.md#127718028defa53d",
+          "introduccion.md#8ba616c9aa3db426",
+          "instalacion.md#335c9b658602e12c",
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f"
+        ],
+        "relevant_ranks": {
+          "instalacion.md#335c9b658602e12c": 3
+        },
+        "first_relevant_rank": 3
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "instalacion.md#335c9b658602e12c",
+          "introduccion.md#8ba616c9aa3db426",
+          "uso.md#38951866b8657542",
+          "introduccion.md#516dad1a0ed21192",
+          "instalacion.md#e97eefafc5886f07"
+        ],
+        "relevant_ranks": {
+          "instalacion.md#335c9b658602e12c": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q07",
+      "query": "descarga inicial del modelo",
+      "relevant_chunk_ids": [
+        "instalacion.md#e97eefafc5886f07"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "instalacion.md#e97eefafc5886f07",
+          "introduccion.md#127718028defa53d",
+          "introduccion.md#8ba616c9aa3db426",
+          "introduccion.md#516dad1a0ed21192",
+          "api.md#3119915db6c0ab95"
+        ],
+        "relevant_ranks": {
+          "instalacion.md#e97eefafc5886f07": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "instalacion.md#e97eefafc5886f07",
+          "introduccion.md#516dad1a0ed21192",
+          "api.md#3119915db6c0ab95",
+          "instalacion.md#335c9b658602e12c",
+          "introduccion.md#8ba616c9aa3db426"
+        ],
+        "relevant_ranks": {
+          "instalacion.md#e97eefafc5886f07": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q08",
+      "query": "cache local del modelo",
+      "relevant_chunk_ids": [
+        "instalacion.md#e97eefafc5886f07"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "api.md#4aa58e59efa24754",
+          "api.md#3119915db6c0ab95",
+          "evaluacion.md#0a4925d4800db687",
+          "instalacion.md#e97eefafc5886f07",
+          "introduccion.md#127718028defa53d"
+        ],
+        "relevant_ranks": {
+          "instalacion.md#e97eefafc5886f07": 4
+        },
+        "first_relevant_rank": 4
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "api.md#3119915db6c0ab95",
+          "instalacion.md#e97eefafc5886f07",
+          "api.md#4aa58e59efa24754",
+          "instalacion.md#335c9b658602e12c",
+          "introduccion.md#516dad1a0ed21192"
+        ],
+        "relevant_ranks": {
+          "instalacion.md#e97eefafc5886f07": 2
+        },
+        "first_relevant_rank": 2
+      }
+    },
+    {
+      "id": "q09",
+      "query": "indexar archivos markdown",
+      "relevant_chunk_ids": [
+        "uso.md#38951866b8657542"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "uso.md#38951866b8657542",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "api.md#4aa58e59efa24754",
+          "uso.md#e1f62ff41177c0e8",
+          "evaluacion.md#0a4925d4800db687"
+        ],
+        "relevant_ranks": {
+          "uso.md#38951866b8657542": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "uso.md#38951866b8657542",
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f"
+        ],
+        "relevant_ranks": {
+          "uso.md#38951866b8657542": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q10",
+      "query": "buscar por significado",
+      "relevant_chunk_ids": [
+        "uso.md#e1f62ff41177c0e8"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "uso.md#e1f62ff41177c0e8",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "introduccion.md#127718028defa53d",
+          "evaluacion.md#0a4925d4800db687",
+          "api.md#4aa58e59efa24754"
+        ],
+        "relevant_ranks": {
+          "uso.md#e1f62ff41177c0e8": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "uso.md#e1f62ff41177c0e8",
+          "uso.md#38951866b8657542",
+          "instalacion.md#e97eefafc5886f07",
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754"
+        ],
+        "relevant_ranks": {
+          "uso.md#e1f62ff41177c0e8": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q11",
+      "query": "mostrar salida JSON",
+      "relevant_chunk_ids": [
+        "uso.md#e1f62ff41177c0e8"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "uso.md#e1f62ff41177c0e8",
+          "api.md#4aa58e59efa24754",
+          "api.md#3119915db6c0ab95",
+          "evaluacion.md#0a4925d4800db687",
+          "instalacion.md#e97eefafc5886f07"
+        ],
+        "relevant_ranks": {
+          "uso.md#e1f62ff41177c0e8": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "uso.md#e1f62ff41177c0e8",
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f"
+        ],
+        "relevant_ranks": {
+          "uso.md#e1f62ff41177c0e8": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q12",
+      "query": "cuantos resultados devolver",
+      "relevant_chunk_ids": [
+        "uso.md#e1f62ff41177c0e8"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "api.md#4aa58e59efa24754",
+          "uso.md#38951866b8657542",
+          "instalacion.md#e97eefafc5886f07"
+        ],
+        "relevant_ranks": {
+          "uso.md#e1f62ff41177c0e8": null
+        },
+        "first_relevant_rank": null
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "instalacion.md#335c9b658602e12c"
+        ],
+        "relevant_ranks": {
+          "uso.md#e1f62ff41177c0e8": null
+        },
+        "first_relevant_rank": null
+      }
+    },
+    {
+      "id": "q13",
+      "query": "como medir la recuperacion",
+      "relevant_chunk_ids": [
+        "evaluacion.md#0a4925d4800db687"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "instalacion.md#e97eefafc5886f07",
+          "uso.md#38951866b8657542",
+          "api.md#4aa58e59efa24754"
+        ],
+        "relevant_ranks": {
+          "evaluacion.md#0a4925d4800db687": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "uso.md#e1f62ff41177c0e8",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "instalacion.md#e97eefafc5886f07",
+          "evaluacion.md#0a4925d4800db687",
+          "uso.md#38951866b8657542"
+        ],
+        "relevant_ranks": {
+          "evaluacion.md#0a4925d4800db687": 4
+        },
+        "first_relevant_rank": 4
+      }
+    },
+    {
+      "id": "q14",
+      "query": "que es Recall en la evaluacion",
+      "relevant_chunk_ids": [
+        "evaluacion.md#0a4925d4800db687"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "introduccion.md#127718028defa53d",
+          "uso.md#38951866b8657542",
+          "api.md#4aa58e59efa24754"
+        ],
+        "relevant_ranks": {
+          "evaluacion.md#0a4925d4800db687": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "api.md#4aa58e59efa24754",
+          "instalacion.md#e97eefafc5886f07",
+          "uso.md#e1f62ff41177c0e8"
+        ],
+        "relevant_ranks": {
+          "evaluacion.md#0a4925d4800db687": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q15",
+      "query": "comparar TF-IDF y embeddings",
+      "relevant_chunk_ids": [
+        "evaluacion.md#0fa2a80dbcda506f"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "introduccion.md#127718028defa53d",
+          "introduccion.md#8ba616c9aa3db426",
+          "api.md#4aa58e59efa24754"
+        ],
+        "relevant_ranks": {
+          "evaluacion.md#0fa2a80dbcda506f": 2
+        },
+        "first_relevant_rank": 2
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "evaluacion.md#0a4925d4800db687",
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "instalacion.md#335c9b658602e12c"
+        ],
+        "relevant_ranks": {
+          "evaluacion.md#0fa2a80dbcda506f": 4
+        },
+        "first_relevant_rank": 4
+      }
+    },
+    {
+      "id": "q16",
+      "query": "consultas etiquetadas en español",
+      "relevant_chunk_ids": [
+        "evaluacion.md#0fa2a80dbcda506f"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "evaluacion.md#0fa2a80dbcda506f",
+          "uso.md#38951866b8657542",
+          "introduccion.md#127718028defa53d",
+          "evaluacion.md#0a4925d4800db687",
+          "api.md#4aa58e59efa24754"
+        ],
+        "relevant_ranks": {
+          "evaluacion.md#0fa2a80dbcda506f": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "evaluacion.md#0fa2a80dbcda506f",
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "evaluacion.md#0a4925d4800db687",
+          "instalacion.md#335c9b658602e12c"
+        ],
+        "relevant_ranks": {
+          "evaluacion.md#0fa2a80dbcda506f": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q17",
+      "query": "levantar el servidor local",
+      "relevant_chunk_ids": [
+        "api.md#3119915db6c0ab95"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "introduccion.md#127718028defa53d",
+          "introduccion.md#8ba616c9aa3db426",
+          "uso.md#38951866b8657542"
+        ],
+        "relevant_ranks": {
+          "api.md#3119915db6c0ab95": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "introduccion.md#127718028defa53d",
+          "instalacion.md#e97eefafc5886f07",
+          "instalacion.md#335c9b658602e12c"
+        ],
+        "relevant_ranks": {
+          "api.md#3119915db6c0ab95": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q18",
+      "query": "puerto 8000",
+      "relevant_chunk_ids": [
+        "api.md#3119915db6c0ab95"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "introduccion.md#127718028defa53d",
+          "introduccion.md#516dad1a0ed21192",
+          "instalacion.md#335c9b658602e12c"
+        ],
+        "relevant_ranks": {
+          "api.md#3119915db6c0ab95": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "instalacion.md#335c9b658602e12c"
+        ],
+        "relevant_ranks": {
+          "api.md#3119915db6c0ab95": 1
+        },
+        "first_relevant_rank": 1
+      }
+    },
+    {
+      "id": "q19",
+      "query": "endpoint de salud",
+      "relevant_chunk_ids": [
+        "api.md#4aa58e59efa24754"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "api.md#4aa58e59efa24754",
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f",
+          "uso.md#38951866b8657542",
+          "instalacion.md#e97eefafc5886f07"
+        ],
+        "relevant_ranks": {
+          "api.md#4aa58e59efa24754": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "instalacion.md#335c9b658602e12c",
+          "uso.md#38951866b8657542",
+          "introduccion.md#516dad1a0ed21192",
+          "introduccion.md#8ba616c9aa3db426",
+          "instalacion.md#e97eefafc5886f07"
+        ],
+        "relevant_ranks": {
+          "api.md#4aa58e59efa24754": null
+        },
+        "first_relevant_rank": null
+      }
+    },
+    {
+      "id": "q20",
+      "query": "endpoint para realizar busquedas",
+      "relevant_chunk_ids": [
+        "api.md#4aa58e59efa24754"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "api.md#4aa58e59efa24754",
+          "uso.md#e1f62ff41177c0e8",
+          "evaluacion.md#0a4925d4800db687",
+          "uso.md#38951866b8657542",
+          "evaluacion.md#0fa2a80dbcda506f"
+        ],
+        "relevant_ranks": {
+          "api.md#4aa58e59efa24754": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "api.md#3119915db6c0ab95",
+          "introduccion.md#516dad1a0ed21192",
+          "api.md#4aa58e59efa24754",
+          "evaluacion.md#0a4925d4800db687",
+          "evaluacion.md#0fa2a80dbcda506f"
+        ],
+        "relevant_ranks": {
+          "api.md#4aa58e59efa24754": 3
+        },
+        "first_relevant_rank": 3
+      }
+    },
+    {
+      "id": "q22",
+      "query": "un solo proceso para la API",
+      "relevant_chunk_ids": [
+        "api.md#3119915db6c0ab95"
+      ],
+      "semantic": {
+        "retrieved_chunk_ids": [
+          "api.md#3119915db6c0ab95",
+          "api.md#4aa58e59efa24754",
+          "introduccion.md#127718028defa53d",
+          "uso.md#e1f62ff41177c0e8",
+          "instalacion.md#e97eefafc5886f07"
+        ],
+        "relevant_ranks": {
+          "api.md#3119915db6c0ab95": 1
+        },
+        "first_relevant_rank": 1
+      },
+      "tfidf_baseline": {
+        "retrieved_chunk_ids": [
+          "api.md#3119915db6c0ab95",
+          "uso.md#38951866b8657542",
+          "api.md#4aa58e59efa24754",
+          "introduccion.md#8ba616c9aa3db426",
+          "introduccion.md#516dad1a0ed21192"
+        ],
+        "relevant_ranks": {
+          "api.md#3119915db6c0ab95": 1
+        },
+        "first_relevant_rank": 1
+      }
+    }
+  ]
+}

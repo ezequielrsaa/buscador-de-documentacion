@@ -1,0 +1,21 @@
+{"id":"q01","query":"como crear un entorno virtual","relevant_chunk_ids":["introduccion.md#8ba616c9aa3db426"]}
+{"id":"q02","query":"requisitos de Python","relevant_chunk_ids":["introduccion.md#516dad1a0ed21192"]}
+{"id":"q03","query":"memoria RAM necesaria","relevant_chunk_ids":["introduccion.md#516dad1a0ed21192"]}
+{"id":"q04","query":"se necesita tarjeta grafica","relevant_chunk_ids":["introduccion.md#516dad1a0ed21192"]}
+{"id":"q05","query":"instalar paquete editable","relevant_chunk_ids":["instalacion.md#335c9b658602e12c"]}
+{"id":"q06","query":"dependencias de desarrollo","relevant_chunk_ids":["instalacion.md#335c9b658602e12c"]}
+{"id":"q07","query":"descarga inicial del modelo","relevant_chunk_ids":["instalacion.md#e97eefafc5886f07"]}
+{"id":"q08","query":"cache local del modelo","relevant_chunk_ids":["instalacion.md#e97eefafc5886f07"]}
+{"id":"q09","query":"indexar archivos markdown","relevant_chunk_ids":["uso.md#38951866b8657542"]}
+{"id":"q10","query":"buscar por significado","relevant_chunk_ids":["uso.md#e1f62ff41177c0e8"]}
+{"id":"q11","query":"mostrar salida JSON","relevant_chunk_ids":["uso.md#e1f62ff41177c0e8"]}
+{"id":"q12","query":"cuantos resultados devolver","relevant_chunk_ids":["uso.md#e1f62ff41177c0e8"]}
+{"id":"q13","query":"como medir la recuperacion","relevant_chunk_ids":["evaluacion.md#0a4925d4800db687"]}
+{"id":"q14","query":"que es Recall en la evaluacion","relevant_chunk_ids":["evaluacion.md#0a4925d4800db687"]}
+{"id":"q15","query":"comparar TF-IDF y embeddings","relevant_chunk_ids":["evaluacion.md#0fa2a80dbcda506f"]}
+{"id":"q16","query":"consultas etiquetadas en español","relevant_chunk_ids":["evaluacion.md#0fa2a80dbcda506f"]}
+{"id":"q17","query":"levantar el servidor local","relevant_chunk_ids":["api.md#3119915db6c0ab95"]}
+{"id":"q18","query":"puerto 8000","relevant_chunk_ids":["api.md#3119915db6c0ab95"]}
+{"id":"q19","query":"endpoint de salud","relevant_chunk_ids":["api.md#4aa58e59efa24754"]}
+{"id":"q20","query":"endpoint para realizar busquedas","relevant_chunk_ids":["api.md#4aa58e59efa24754"]}
+{"id":"q22","query":"un solo proceso para la API","relevant_chunk_ids":["api.md#3119915db6c0ab95"]}

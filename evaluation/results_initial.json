@@ -1,0 +1,32 @@
+{
+  "baseline_name": "before-heading-only-fragment-filter",
+  "corpus_state": "Original 15-fragment set, including four heading-only fragments",
+  "environment": {
+    "python": "3.12",
+    "platform": "Windows",
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "chunking": {
+      "chunk_chars": 1800,
+      "chunk_overlap_chars": 150,
+      "max_tokens": 510
+    }
+  },
+  "metrics": {
+    "top_k": 5,
+    "query_count": 22,
+    "semantic": {
+      "recall_at_k": 0.8409090909090909,
+      "mrr_at_k": 0.6666666666666666,
+      "mean_query_latency_seconds": 0.024166686391584914
+    },
+    "tfidf_baseline": {
+      "recall_at_k": 0.8409090909090909,
+      "mrr_at_k": 0.696969696969697
+    }
+  },
+  "limitations": [
+    "The corpus and labels are demonstrative.",
+    "This is not a general benchmark.",
+    "The metrics describe the original fragment set."
+  ]
+}

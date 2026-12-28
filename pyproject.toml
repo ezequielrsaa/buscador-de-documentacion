@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-doc-search"
+version = "0.1.0"
+description = "Busqueda semantica local para documentacion Markdown"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "semantic-doc-search contributors"}]
+dependencies = [
+  "numpy>=1.26,<2.2",
+  "sentence-transformers>=3.0,<6",
+  "typer>=0.12,<1",
+  "fastapi>=0.115,<1",
+  "uvicorn[standard]>=0.30,<1",
+  "scikit-learn>=1.5,<2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<9",
+  "pytest-cov>=5,<7",
+  "ruff>=0.8,<1",
+  "mypy>=1.13,<2",
+  "httpx>=0.27,<1",
+]
+
+[project.scripts]
+docsearch = "docsearch.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+docsearch = ["py.typed"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+markers = ["real_model: uses the real sentence-transformer model and may access the cache or internet"]
+
+[tool.mypy]
+python_version = "3.11"
+mypy_path = "src"
+strict = true
+files = ["src"]
+plugins = []
+follow_imports = "skip"
+ignore_missing_imports = true
+disable_error_code = ["misc", "untyped-decorator"]
+
